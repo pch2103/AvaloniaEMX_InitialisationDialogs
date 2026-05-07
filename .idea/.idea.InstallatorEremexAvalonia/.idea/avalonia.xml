@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="InstallatorEremexAvalonia/App.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/MainWindow.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Resources/FontEditorTheme.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Resources/ModifiedResources.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Styles/CustomDarkTheme.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Styles/WindowStyles.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/ActivationUtilityView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/ChangeUsernameAndPasswordView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/ErrorBlockView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/InfoBlockView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

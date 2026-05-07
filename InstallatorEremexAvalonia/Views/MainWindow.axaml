@@ -1,0 +1,29 @@
+<mx:MxWindow xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:mx="https://schemas.eremexcontrols.net/avalonia"
+             xmlns:views="clr-namespace:InstallatorEremexAvalonia.Views"
+             x:Class="InstallatorEremexAvalonia.Views.MainWindow"
+             SizeToContent="WidthAndHeight"
+             SystemDecorations="None"
+             ShowMinimizeButton="False"
+             ShowMaximizeButton="False"
+             ShowCloseButton="False"
+             ShowCaptionSeparator="False"
+             Classes="no-titlebar">
+    
+    <Grid>
+        <!-- Фон с размытием -->
+        <Border Classes="main-window-background" />
+        <!-- Основное содержимое поверх размытого фона -->
+        <Border Classes="content-overlay" Margin="0,16">
+            <ContentControl x:Name="MainContentControl">
+
+                <!-- Change Username And Password-->
+                <views:Stage2_InstallationType />
+                
+            </ContentControl>
+        </Border>
+    </Grid>
+</mx:MxWindow>
