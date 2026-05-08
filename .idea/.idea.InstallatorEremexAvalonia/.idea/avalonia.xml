@@ -13,6 +13,8 @@
         <entry key="InstallatorEremexAvalonia/Views/ChangeUsernameAndPasswordView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/ErrorBlockView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/InfoBlockView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/MainWindow.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage1-LanguageSelect.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
       </map>
     </option>

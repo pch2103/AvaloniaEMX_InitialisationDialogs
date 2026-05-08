@@ -15,36 +15,39 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = InstallatorEremexAvalonia
-build_property.ProjectDir = C:\Users\CheP\RiderProjects\InstallatorEremexAvalonia\InstallatorEremexAvalonia\
+build_property.ProjectDir = C:\Users\CheP\RiderProjects\installatorEremexAvalonia\InstallatorEremexAvalonia\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/App.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Resources/ModifiedResources.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Resources/ModifiedResources.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Resources/ModifiedResourcesColor.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Resources/ModifiedResourcesColor.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Styles/ControlsCustomStyles.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Styles/ControlsCustomStyles.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Styles/CustomDarkTheme.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Styles/CustomDarkTheme.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Styles/WindowStyles.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Styles/WindowStyles.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Views/ErrorBlockView.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/ErrorBlockView.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Views/InfoBlockView.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/InfoBlockView.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Views/MainWindow.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/CheP/RiderProjects/InstallatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml]
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage1-LanguageSelect.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

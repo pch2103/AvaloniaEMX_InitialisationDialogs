@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "NIlgYdC8QDQ=",
+  "dgSpecHash": "VPFZo24VImg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\CheP\\RiderProjects\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia.csproj",
+  "projectFilePath": "C:\\Users\\CheP\\RiderProjects\\installatorEremexAvalonia\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\CheP\\.nuget\\packages\\avalonia\\11.3.8\\avalonia.11.3.8.nupkg.sha512",
     "C:\\Users\\CheP\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.25547.20250602\\avalonia.angle.windows.natives.2.1.25547.20250602.nupkg.sha512",

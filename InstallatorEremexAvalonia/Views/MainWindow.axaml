@@ -21,7 +21,7 @@
             <ContentControl x:Name="MainContentControl">
 
                 <!-- Change Username And Password-->
-                <views:Stage2_InstallationType />
+                <views:Stage1_LanguageSelect />
                 
             </ContentControl>
         </Border>

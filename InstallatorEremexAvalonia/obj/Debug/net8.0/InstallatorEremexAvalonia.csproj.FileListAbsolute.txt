@@ -186,3 +186,4 @@ C:\Users\CheP\RiderProjects\InstallatorEremexAvalonia\InstallatorEremexAvalonia\
 C:\Users\CheP\RiderProjects\InstallatorEremexAvalonia\InstallatorEremexAvalonia\obj\Debug\net8.0\InstallatorEremexAvalonia.pdb
 C:\Users\CheP\RiderProjects\InstallatorEremexAvalonia\InstallatorEremexAvalonia\obj\Debug\net8.0\InstallatorEremexAvalonia.genruntimeconfig.cache
 C:\Users\CheP\RiderProjects\InstallatorEremexAvalonia\InstallatorEremexAvalonia\obj\Debug\net8.0\ref\InstallatorEremexAvalonia.dll
+C:\Users\CheP\RiderProjects\installatorEremexAvalonia\InstallatorEremexAvalonia\obj\Debug\net8.0\InstallatorEremexAvalonia.sourcelink.json

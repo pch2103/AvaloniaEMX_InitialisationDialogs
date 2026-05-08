@@ -10,7 +10,11 @@ public partial class MainWindow : MxWindow
     {
         InitializeComponent();
     }
-    
+    public void ShowStage2()
+    {
+        MainContentControl.Content = new Stage2_InstallationType();
+    }
+
     public void CloseWindow()
     {
         Close();

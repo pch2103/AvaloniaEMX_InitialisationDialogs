@@ -8735,11 +8735,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\CheP\\RiderProjects\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia.csproj",
+      "projectUniqueName": "C:\\Users\\CheP\\RiderProjects\\installatorEremexAvalonia\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia.csproj",
       "projectName": "InstallatorEremexAvalonia",
-      "projectPath": "C:\\Users\\CheP\\RiderProjects\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia.csproj",
+      "projectPath": "C:\\Users\\CheP\\RiderProjects\\installatorEremexAvalonia\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia.csproj",
       "packagesPath": "C:\\Users\\CheP\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\CheP\\RiderProjects\\InstallatorEremexAvalonia\\InstallatorEremexAvalonia\\obj\\",
+      "outputPath": "C:\\Users\\CheP\\RiderProjects\\installatorEremexAvalonia\\InstallatorEremexAvalonia\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
