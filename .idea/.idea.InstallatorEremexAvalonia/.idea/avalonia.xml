@@ -7,6 +7,8 @@
         <entry key="InstallatorEremexAvalonia/MainWindow.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Resources/FontEditorTheme.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Resources/ModifiedResources.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Resources/ModifiedResourcesColor.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Styles/ControlsCustomStyles.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Styles/CustomDarkTheme.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Styles/WindowStyles.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/ActivationUtilityView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />

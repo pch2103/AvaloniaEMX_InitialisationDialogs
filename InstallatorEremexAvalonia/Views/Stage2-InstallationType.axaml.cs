@@ -15,6 +15,14 @@ public partial class Stage2_InstallationType : UserControl
         InitializeComponent();
     }
     
+    private void Apply_Click(object? sender, RoutedEventArgs e)
+    {
+        if (VisualRoot is MainWindow mainWindow)
+        {
+            mainWindow.ShowStage3();
+        }
+    }
+    
     private void CloseButton_Click(object? sender, RoutedEventArgs e)
     {
         if (VisualRoot is MainWindow mainWindow)

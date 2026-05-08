@@ -106,7 +106,7 @@
         <Border Grid.Row="5" Margin="{StaticResource ThemePaddingSides-Medium}">
             <Grid>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Spacing="8">
-                    <Button Classes="Primary Large">
+                    <Button Classes="Primary Large" Click="Apply_Click">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
                             <Path Data="{StaticResource ArrowRight}"
