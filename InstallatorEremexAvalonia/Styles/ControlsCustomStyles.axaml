@@ -5,6 +5,19 @@
         xmlns:mxev="clr-namespace:Eremex.AvaloniaUI.Controls.Editors.Visuals;assembly=Eremex.Avalonia.Controls"
         xmlns:mxe="https://schemas.eremexcontrols.net/avalonia/editors">
 
+    <Style Selector="Canvas.spinner">
+        <Style.Animations>
+            <Animation Duration="0:0:1" IterationCount="Infinite">
+                <KeyFrame Cue="0%">
+                    <Setter Property="RotateTransform.Angle" Value="0"/>
+                </KeyFrame>
+                <KeyFrame Cue="100%">
+                    <Setter Property="RotateTransform.Angle" Value="360"/>
+                </KeyFrame>
+            </Animation>
+        </Style.Animations>
+    </Style>
+    
     <Style Selector="TextBlock:disabled">
         <Setter Property="Foreground" Value="{DynamicResource BackgroundColor-500}" />
     </Style>

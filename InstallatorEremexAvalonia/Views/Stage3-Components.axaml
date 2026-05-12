@@ -2,11 +2,9 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mxe="https://schemas.eremexcontrols.net/avalonia/editors"
              xmlns:mxtl="https://schemas.eremexcontrols.net/avalonia/treelist"
-             xmlns:local="clr-namespace:InstallatorEremexAvalonia.Views"
              Width="600"
              MinHeight="400"
              xmlns:mxtlvis="clr-namespace:Eremex.AvaloniaUI.Controls.TreeList.Visuals;assembly=Eremex.Avalonia.Controls"
-             xmlns:mxvis="Eremex.AvaloniaUI.Controls.DataControl.Visuals;assembly=Eremex.Avalonia.Controls"
              xmlns:visuals="clr-namespace:Eremex.AvaloniaUI.Controls.DataControl.Visuals;assembly=Eremex.Avalonia.Controls"
              x:Class="InstallatorEremexAvalonia.Views.Stage3_Components">
 
@@ -81,6 +79,7 @@
                 <Grid Margin="{StaticResource ThemePadding-Medium}">
                     <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
                         <mxtl:TreeListControl Name="ComponentsList" 
+                                              MaxHeight="240" 
                                               x:CompileBindings="False"
                                               ItemsSource="{Binding Items}" 
                                               ChildrenFieldName="Children"
@@ -100,8 +99,16 @@
                                 </mxtl:TreeListColumn>
                             </mxtl:TreeListControl.Columns>
                             <mxtl:TreeListControl.Styles>
+                                <Style Selector="mxtl|TreeListControl">
+                                    <Setter Property="BorderBrush" Value="{StaticResource BackgroundColor-500}"/>
+                                    <Setter Property="BorderThickness" Value="1"/>
+                                </Style>
+                                <Style Selector="mxtlvis|TreeListRowControl">
+                                    <Setter Property="BorderBrush" Value="{StaticResource BackgroundColor-700}"/>
+                                </Style>
                                 <Style Selector="mxtlvis|TreeListCellControl">
                                     <Setter Property="FontSize" Value="{StaticResource ThemeSize-Subs}" />
+                                    <Setter Property="BorderBrush" Value="{StaticResource BackgroundColor-700}"/>
                                 </Style>
                                 <Style Selector="visuals|ColumnHeaderControl">
                                     <Setter Property="FontSize" Value="{StaticResource ThemeSize-Subs}" />
@@ -112,9 +119,7 @@
                                 </Style>
                             </mxtl:TreeListControl.Styles>
                         </mxtl:TreeListControl>
-                        
                     </StackPanel>
-                    
                 </Grid>
             </Grid>
         </Border>
@@ -123,7 +128,7 @@
         <Border Grid.Row="4" Margin="{StaticResource ThemePaddingSides-Medium}">
             <Grid>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Spacing="8">
-                    <Button Classes="Primary Large">
+                    <Button Classes="Primary Large" Click="Apply_Click">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
                             <Path Data="{StaticResource ApplyIcon}"

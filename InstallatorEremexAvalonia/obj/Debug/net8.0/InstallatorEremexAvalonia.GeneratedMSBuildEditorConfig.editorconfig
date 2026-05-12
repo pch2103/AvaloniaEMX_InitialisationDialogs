@@ -54,3 +54,6 @@ build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
 [C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage3-Components.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage4_InstallingPackages.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

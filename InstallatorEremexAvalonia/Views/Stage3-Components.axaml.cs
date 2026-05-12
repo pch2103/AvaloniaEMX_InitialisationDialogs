@@ -71,7 +71,13 @@ public partial class Stage3_Components : UserControl
         ComponentsList.ExpandAllNodes();
     }
 
-    
+    private void Apply_Click(object? sender, RoutedEventArgs e)
+    {
+        if (VisualRoot is MainWindow mainWindow)
+        {
+            mainWindow.ShowStage4();
+        }
+    }
     private void CloseButton_Click(object? sender, RoutedEventArgs e)
     {
         if (VisualRoot is MainWindow mainWindow)

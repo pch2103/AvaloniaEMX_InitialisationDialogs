@@ -10,6 +10,11 @@ public partial class MainWindow : MxWindow
     {
         InitializeComponent();
     }
+    
+    public void ShowStage1()
+    {
+        MainContentControl.Content = new Stage1_LanguageSelect();
+    }
     public void ShowStage2()
     {
         MainContentControl.Content = new Stage2_InstallationType();
@@ -17,6 +22,10 @@ public partial class MainWindow : MxWindow
     public void ShowStage3()
     {
         MainContentControl.Content = new Stage3_Components();
+    }
+    public void ShowStage4()
+    {
+        MainContentControl.Content = new Stage4_InstallingPackages();
     }
     public void CloseWindow()
     {

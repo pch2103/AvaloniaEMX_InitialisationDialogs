@@ -8,6 +8,7 @@
         <entry key="InstallatorEremexAvalonia/Resources/FontEditorTheme.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Resources/ModifiedResources.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Resources/ModifiedResourcesColor.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Stage4-InstallingPackages.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Styles/ControlsCustomStyles.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Styles/CustomDarkTheme.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Styles/WindowStyles.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
@@ -18,6 +19,7 @@
         <entry key="InstallatorEremexAvalonia/Views/MainWindow.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage1-LanguageSelect.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage3-Components.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
       </map>
     </option>
   </component>
