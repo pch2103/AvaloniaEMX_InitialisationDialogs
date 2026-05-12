@@ -27,6 +27,11 @@ public partial class MainWindow : MxWindow
     {
         MainContentControl.Content = new Stage4_InstallingPackages();
     }
+    
+    public void ShowStage5()
+    {
+        MainContentControl.Content = new Stage5_Splash1();
+    }
     public void CloseWindow()
     {
         Close();

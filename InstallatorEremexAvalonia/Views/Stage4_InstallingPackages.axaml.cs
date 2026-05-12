@@ -22,7 +22,7 @@ public partial class Stage4_InstallingPackages : UserControl
 
         if (VisualRoot is MainWindow mainWindow)
         {
-            mainWindow.ShowStage1();
+            mainWindow.ShowStage5();
         }
     }
 
