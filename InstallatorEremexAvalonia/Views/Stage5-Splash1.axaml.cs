@@ -24,7 +24,7 @@ public partial class Stage5_Splash1 : UserControl
     {
         if (VisualRoot is MainWindow mainWindow)
         {
-            mainWindow.ShowStage5();
+            mainWindow.ShowStage6();
         }
     }
     

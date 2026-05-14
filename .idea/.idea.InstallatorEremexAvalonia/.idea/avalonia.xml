@@ -21,6 +21,8 @@
         <entry key="InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage3-Components.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage4_InstallingPackages.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage5-Splash1.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage6-License.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
       </map>
     </option>
   </component>
