@@ -37,6 +37,16 @@ public partial class MainWindow : MxWindow
     {
         MainContentControl.Content = new Stage6_License();
     }
+    
+    public void ShowStage7()
+    {
+        MainContentControl.Content = new Stage7__ConsentMetadata();
+    }
+    
+    public void ShowStage8()
+    {
+        MainContentControl.Content = new Stage8_СalculationMetadata();
+    }
     public void CloseWindow()
     {
         Close();

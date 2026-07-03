@@ -63,3 +63,9 @@ build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
 [C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage6-License.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage7_ConsentMetadata.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage8_СalculationMetadata.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

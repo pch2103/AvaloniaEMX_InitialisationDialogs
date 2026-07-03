@@ -16,7 +16,7 @@ public partial class Stage6_License : UserControl
     {
         if (VisualRoot is MainWindow mainWindow)
         {
-            mainWindow.ShowStage6();
+            mainWindow.ShowStage7();
         }
     }
     

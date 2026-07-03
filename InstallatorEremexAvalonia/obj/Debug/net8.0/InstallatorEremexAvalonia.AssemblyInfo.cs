@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InstallatorEremexAvalonia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e800b7046e141e1e25101f854465da7535d4e884")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f98748265ae060d3e214ec3cbd48b20c0b6b8f98")]
 [assembly: System.Reflection.AssemblyProductAttribute("InstallatorEremexAvalonia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InstallatorEremexAvalonia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

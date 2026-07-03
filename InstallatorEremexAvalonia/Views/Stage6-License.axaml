@@ -106,8 +106,8 @@
         
         <Grid Grid.Row="3" Margin="{StaticResource ThemePaddingDownAndSides-Medium}" HorizontalAlignment="Left">
             <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
-                <RadioButton Content="Я принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="False" />
-                <RadioButton Content="Я не принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="True" />
+                <RadioButton Content="Я принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="True" />
+                <RadioButton Content="Я не принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="False" />
             </StackPanel>
         </Grid>
 
