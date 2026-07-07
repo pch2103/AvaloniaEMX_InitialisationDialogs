@@ -18,6 +18,7 @@
         <entry key="InstallatorEremexAvalonia/Views/InfoBlockView.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/MainWindow.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage1-LanguageSelect.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage10_ComponentsSelection.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage3-Components.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage4_InstallingPackages.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />

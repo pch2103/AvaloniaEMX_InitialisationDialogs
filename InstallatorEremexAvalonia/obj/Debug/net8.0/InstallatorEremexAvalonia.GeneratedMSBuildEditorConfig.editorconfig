@@ -49,6 +49,15 @@ build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 [C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage1-LanguageSelect.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage10_ComponentsSelection.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage11_SetupType.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage12_DomainJoin.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
 [C:/Users/CheP/RiderProjects/installatorEremexAvalonia/InstallatorEremexAvalonia/Views/Stage2-InstallationType.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 

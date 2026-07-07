@@ -69,7 +69,7 @@ public partial class Stage9_DiskSelection : UserControl
     {
         if (VisualRoot is MainWindow mainWindow)
         {
-            mainWindow.ShowStage9();
+            mainWindow.ShowStage10();
         }
     }
 

@@ -52,6 +52,21 @@ public partial class MainWindow : MxWindow
     {
         MainContentControl.Content = new Stage9_DiskSelection();
     }
+
+    public void ShowStage10()
+    {
+        MainContentControl.Content = new Stage10_ComponentsSelection();
+    }
+
+    public void ShowStage11()
+    {
+        MainContentControl.Content = new Stage11_SetupType();
+    }
+
+    public void ShowStage12()
+    {
+        MainContentControl.Content = new Stage12_DomainJoin();
+    }
     public void CloseWindow()
     {
         Close();
