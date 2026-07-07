@@ -106,7 +106,7 @@
         
         <Grid Grid.Row="3" Margin="{StaticResource ThemePaddingDownAndSides-Medium}" HorizontalAlignment="Left">
             <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
-                <RadioButton Content="Я принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="True" />
+                <RadioButton x:Name="AcceptRadio" Content="Я принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="True" />
                 <RadioButton Content="Я не принимаю условия Лицензионного соглашения" Classes="Large" IsChecked="False" />
             </StackPanel>
         </Grid>
@@ -114,7 +114,7 @@
         <!-- 5. Нижние кнопки -->
         <Border Grid.Row="4" Margin="{StaticResource ThemePaddingSides-Medium}">
             <Grid>
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Spacing="8">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
                     <Button Classes="Primary Large" Click="Prev_Click">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
@@ -128,7 +128,7 @@
                                        VerticalAlignment="Center" />
                         </Grid>
                     </Button>
-                    <Button Classes="Primary Large" Click="Next_Click">
+                    <Button x:Name="NextButton" Classes="Primary Large" Click="Next_Click" IsEnabled="False">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
                             <Path Data="{StaticResource ArrowRight}"

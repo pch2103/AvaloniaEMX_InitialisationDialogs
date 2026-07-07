@@ -5,7 +5,7 @@ using Avalonia.Input;
 using Avalonia.Interactivity;
 using Eremex.AvaloniaUI.Controls.TreeList;
 using Avalonia.Markup.Xaml;
-using CommunityToolkit.Mvvm.ComponentModel;
+
 
 namespace InstallatorEremexAvalonia.Views;
 

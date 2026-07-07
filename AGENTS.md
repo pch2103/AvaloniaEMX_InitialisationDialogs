@@ -14,7 +14,7 @@ No test, lint, or typecheck projects exist. The only verification is building.
 - **Single** .NET 8 / Avalonia 11.3.8 desktop app (`WinExe`), with **Eremex commercial controls** (v1.3.x).
 - **Code-behind wizard** — no MVVM, no DI, no navigation service. `MainWindow` holds a named `ContentControl` (`MainContentControl`). Each Stage `UserControl` references `VisualRoot` to call `ShowStageN()` methods directly on `MainWindow`.
 - **No `ViewModels/`, `Models/`, or `Services/`** directories. All logic is in `Views/*.axaml.cs`.
-- `CommunityToolkit.Mvvm` is referenced only for `ObservableObject` used in `Stage3-Components.axaml.cs` — not a real MVVM setup.
+- No MVVM. `Stage3_Components` uses self-DataContext (`this.DataContext = this`), not a separate ViewModel.
 - Entrypoint: `Program.cs` → `App.axaml.cs` → `MainWindow`.
 
 ## Stage flow

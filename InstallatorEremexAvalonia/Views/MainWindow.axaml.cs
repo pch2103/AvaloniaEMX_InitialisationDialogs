@@ -47,6 +47,11 @@ public partial class MainWindow : MxWindow
     {
         MainContentControl.Content = new Stage8_СalculationMetadata();
     }
+
+    public void ShowStage9()
+    {
+        MainContentControl.Content = new Stage9_DiskSelection();
+    }
     public void CloseWindow()
     {
         Close();

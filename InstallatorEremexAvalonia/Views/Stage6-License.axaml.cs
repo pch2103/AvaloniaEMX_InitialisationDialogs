@@ -11,6 +11,10 @@ public partial class Stage6_License : UserControl
     public Stage6_License()
     {
         InitializeComponent();
+
+        NextButton.IsEnabled = AcceptRadio.IsChecked == true;
+
+        AcceptRadio.IsCheckedChanged += (s, e) => NextButton.IsEnabled = AcceptRadio.IsChecked == true;
     }
     private void Next_Click(object? sender, RoutedEventArgs e)
     {

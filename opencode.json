@@ -22,5 +22,13 @@
       "template": "dotnet build",
       "description": "Build the .NET project"
     }
+  },
+  "agent": {
+    "plan": {
+      "model": "openrouter/deepseek/deepseek-v4-pro"
+    },
+    "build": {
+      "model": "openrouter/deepseek/deepseek-v4-flash"
+    }
   }
 }

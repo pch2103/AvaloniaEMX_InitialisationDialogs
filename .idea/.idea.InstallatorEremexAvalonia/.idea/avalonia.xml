@@ -24,7 +24,9 @@
         <entry key="InstallatorEremexAvalonia/Views/Stage5-Splash1.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage6-License.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage7_ ConsentMetadata.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage7_ConsentMetadata.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
         <entry key="InstallatorEremexAvalonia/Views/Stage8_СalculationMetadata.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
+        <entry key="InstallatorEremexAvalonia/Views/Stage9_DiskSelection.axaml" value="InstallatorEremexAvalonia/InstallatorEremexAvalonia.csproj" />
       </map>
     </option>
   </component>

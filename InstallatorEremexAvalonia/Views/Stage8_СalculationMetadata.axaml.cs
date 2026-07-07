@@ -16,7 +16,7 @@ public partial class Stage8_СalculationMetadata : UserControl
     {
         if (VisualRoot is MainWindow mainWindow)
         {
-            mainWindow.ShowStage8();
+            mainWindow.ShowStage9();
         }
     }
     
@@ -55,6 +55,8 @@ public partial class Stage8_СalculationMetadata : UserControl
 
             // Записываем результат обратно через EditorValue
             RequiredSpaceResult.EditorValue = $"{result} Гб";
+
+            NextButton.IsEnabled = true;
         }
         else
         {

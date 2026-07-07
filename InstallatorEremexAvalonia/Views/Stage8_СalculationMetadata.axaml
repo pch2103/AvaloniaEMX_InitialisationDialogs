@@ -153,7 +153,7 @@
         <!-- 5. Нижние кнопки -->
         <Border Grid.Row="5" Margin="{StaticResource ThemePaddingSides-Medium}">
             <Grid>
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Spacing="8">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
                     <Button Classes="Primary Large" Click="Prev_Click">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
@@ -167,7 +167,7 @@
                                        VerticalAlignment="Center" />
                         </Grid>
                     </Button>
-                    <Button Classes="Primary Large" Click="Next_Click">
+                    <Button x:Name="NextButton" Classes="Primary Large" Click="Next_Click" IsEnabled="False">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
                             <Path Data="{StaticResource ArrowRight}"

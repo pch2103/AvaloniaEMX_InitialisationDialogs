@@ -11,6 +11,14 @@ public partial class Stage7__ConsentMetadata : UserControl
     public Stage7__ConsentMetadata()
     {
         InitializeComponent();
+
+        NextButton.IsEnabled = ConsentCheck.IsChecked == true;
+
+        ConsentCheck.PropertyChanged += (s, e) =>
+        {
+            if (e.Property.Name == "IsChecked")
+                NextButton.IsEnabled = ConsentCheck.IsChecked == true;
+        };
     }
     
     private void Next_Click(object? sender, RoutedEventArgs e)
