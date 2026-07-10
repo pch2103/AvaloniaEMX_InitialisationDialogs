@@ -1,0 +1,72 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
+             Width="600"
+             MinHeight="400"
+             x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage15_InstallComplete">
+  <Grid RowDefinitions="Auto,Auto,*,Auto,Auto">
+     <local:StageTitleBar Grid.Row="0"/>
+    <!-- 1. Banner -->
+    <Border Grid.Row="1" Margin="0 0 0 8">
+      <Grid>
+        <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic2-big.png"
+               HorizontalAlignment="Stretch"
+               VerticalAlignment="Center"
+               Stretch="UniformToFill" />
+        <StackPanel VerticalAlignment="Top"
+                    HorizontalAlignment="Center"
+                    Margin="0,16,0,0">
+          <TextBlock Text="Завершение установки"
+                     MaxWidth="600"
+                     TextWrapping="Wrap"
+                     Classes="ONE-H0-Bold"
+                     TextAlignment="Center"
+                     Foreground="{StaticResource ForegroundColor}" />
+          <TextBlock Text="Система AxxonNext v.5.5.2.5 установлена и готова к работе."
+                     MaxWidth="500"
+                     TextWrapping="Wrap"
+                     Classes="ONE-Pararaph-Bold"
+                     TextAlignment="Center"
+                     Foreground="{StaticResource ForegroundColor}"
+                     Opacity="0.8" />
+          <Grid Margin="0 6 0 0">
+            <Svg Path="/Assets/Icon9-end.svg" Width="80" Height="80" />
+          </Grid>
+        </StackPanel>
+      </Grid>
+    </Border>
+    <!-- 2. Content -->
+    <Border Grid.Row="2" Margin="{StaticResource ThemePaddingDownAndSides-Medium}">
+      <Grid>
+        <Border Classes="content-background" />
+        <Grid Margin="{StaticResource ThemePadding-Medium}">
+          <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
+            <TextBlock TextWrapping="Wrap" Classes="ONE-H2-Bold" Text="Внимание!" />
+            <TextBlock TextWrapping="Wrap" Classes="ONE-H3-Regular" Margin="{StaticResource ThemePaddingDown-Half}"
+                       Text="При первой авторизации введите:&#x0a;Имя пользователя: root&#x0a;Пароль: root&#x0a;Затем будет запрошено изменение пароля." />
+            <TextBlock TextWrapping="Wrap" Classes="ONE-H2-Bold" Text="Важно!" />
+            <TextBlock TextWrapping="Wrap" Classes="ONE-H3-Regular"
+                       Text="Надежно сохраните новый пароль.&#x0a;Утерянный пароль администратора от локальной системы AxxonNext не восстанавливается. Потребуется переустановка системы с потерей базы данных пользователей.&#x0a;Для системы, подключенной к cloud.itv.ru, доступно восстановление пароля через облако (см. документацию облачного сервиса ITV Cloud)" />
+          </StackPanel>
+        </Grid>
+      </Grid>
+    </Border>
+    <!-- 3. InfoBlock -->
+    <StackPanel Grid.Row="3" Spacing="{StaticResource ThemeSize-Min}"
+                Margin="{StaticResource ThemePaddingSides-Medium}">
+      <Border>
+        <ContentControl>
+          <local:InfoBlockView BodyText="Нажмите &quot;Завершить&quot; для выхода из программы установки." />
+        </ContentControl>
+      </Border>
+    </StackPanel>
+    <!-- 4. Buttons -->
+    <Border Grid.Row="4" Margin="{StaticResource ThemePaddingSides-Medium}">
+      <Grid>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+          <Button Content="Завершить" Classes="Primary Large" Click="CompleteButton_Click" />
+        </StackPanel>
+      </Grid>
+    </Border>
+  </Grid>
+</UserControl>

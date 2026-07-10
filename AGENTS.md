@@ -35,7 +35,10 @@ No test, lint, or typecheck projects exist. The only verification is building.
 | 9 | `Stage9_DiskSelection` | Disk selection (DriveInfo) | Stage10 | Stage8 |
 | 10 | `Stage10_ComponentsSelection` | Component selection (Eremex CheckEditor) | Stage11 | Stage9 |
 | 11 | `Stage11_SetupType` | Setup type (Radio + InfoBlockView) | Stage12 | Stage10 |
-| 12 | `Stage12_DomainJoin` | Domain join options | — (self-loop bug) | Stage11 |
+| 12 | `Stage12_DomainJoin` | Domain join options | Stage13 | Stage11 |
+| 13 | `Stage13_ParametersCheck` | Parameter summary review | Stage14 | Stage12 |
+| 14 | `Stage14_InstallProgress` | Progress bar (auto-advances) | Stage15 (auto) | — |
+| 15 | `Stage15_InstallComplete` | Installation complete, close | — | Stage14 |
 
 ## Styling
 
@@ -59,7 +62,7 @@ No test, lint, or typecheck projects exist. The only verification is building.
 - Only **Debug** configuration includes `Avalonia.Diagnostics` (see csproj conditional).
 - app.manifest is required on Windows for window transparency — do not remove.
 - `.gitignore` is in the repo root — standard .NET/Avalonia rules (bin/, obj/, .vs/, .idea/, NuGet artifacts). Do not remove or override.
-- `Stage12_DomainJoin` has a self-navigation bug: `Next_Click` calls `mainWindow.ShowStage12()` instead of a next stage. Fix when Stage13 is added or the wizard should complete.
+- `Stage12_DomainJoin` now forwards to `Stage13_ParametersCheck`.
 
 ## AI Behavior Rules (Правила поведения ИИ)
 

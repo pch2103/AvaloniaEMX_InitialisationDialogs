@@ -1,0 +1,27 @@
+# AvaloniaEMX_InitialisationDialogs — Roo Code Rules
+
+## Project Overview
+.NET 8 / Avalonia 11.3.8 desktop app with Eremex commercial controls. Code-behind wizard pattern — no MVVM, no DI.
+
+## Build
+dotnet build — only verification command (no tests, no linters).
+
+## Architecture
+- Single WinExe project, Eremex DeltaDesign theme (Dark)
+- MainWindow extends MxWindow, uses ContentControl to switch stages
+- All logic in Views/*.axaml.cs — NO ViewModels, NO Services
+- Entrypoint: Program.cs → App.axaml.cs → MainWindow
+- Reusable controls: InfoBlockView, ErrorBlockView (StyledProperty-based)
+
+## Stage Navigation
+12 stages, imperative navigation via VisualRoot → MainWindow.ShowStageN()
+Stages use underscores in filenames: Stage1_LanguageSelect, Stage4_InstallingPackages, etc.
+
+## Coding Rules
+1. NEVER introduce MVVM or DI — keep logic in code-behind
+2. Use compiled bindings (x:DataType required with {Binding})
+3. Use Eremex controls (TreeListControl, TextEditor, ButtonEdit) over standard Avalonia
+4. Preserve Cyrillic class names and comments (e.g., Stage8_СalculationMetadata)
+5. Small diffs — don't rewrite whole files
+6. Do not modify app.manifest
+7. Stage names use underscores only (unified convention)

@@ -1,0 +1,73 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mx="https://schemas.eremexcontrols.net/avalonia"
+             xmlns:mxe="https://schemas.eremexcontrols.net/avalonia/editors"
+             xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
+             Width="600"
+             MinHeight="100"
+             x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage1_LanguageSelect">
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
+        <local:StageTitleBar Grid.Row="0"/>
+        <!-- 2. Картинка-Баннер с заголовком и иконкой -->
+        <Border Grid.Row="1" Margin="0 0 0 8 ">
+            <Grid>
+                <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic2-small.png"
+                       HorizontalAlignment="Stretch"
+                       VerticalAlignment="Center"
+                       Stretch="UniformToFill" />
+                <StackPanel VerticalAlignment="Top"
+                            HorizontalAlignment="Center"
+                            Margin="0,8,0,0"> <!-- Отступ текста от краев картинки -->
+
+                    <Grid Grid.Row="1">
+                        <Svg Path="/Assets/Icon1-language.svg" Width="80" Height="80" />
+                    </Grid>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <!-- 3. Контент -->
+
+        <Border Grid.Row="2" Margin="{StaticResource ThemePaddingDownAndSides-Medium}">
+            <Grid>
+                <!-- Фон для блока контента -->
+                <Border Classes="content-background" />
+                <!-- Функционал -->
+                <Grid Margin="{StaticResource ThemePadding-Medium}">
+                    <StackPanel x:Name="HostBlock" Spacing="{StaticResource ThemeSize-Min}" IsVisible="True" Orientation="Vertical"
+                                VerticalAlignment="Top">
+                        <TextBlock Text="Выбор языка установки диалогов:"
+                                   VerticalAlignment="Center"
+                                   Classes="One-Subs-Regular" />
+                        <mxe:ComboBoxEditor x:Name="LanguageComboBox" Classes="Large"
+                                            SelectedItem="{x:Static local:LanguageEnum.LanguageItem1}"
+                                            ItemsSource="{mx:EnumItemsSource
+                                            EnumType=local:LanguageEnum, ImageSize='20, 20',
+                                            ShowImages=True, ShowNames=True}">
+                        </mxe:ComboBoxEditor>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- 5. Нижние кнопки -->
+        <Border Grid.Row="3" Margin="{StaticResource ThemePaddingSides-Medium}">
+            <Grid>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+                    <Button Classes="Primary Large" Click="Apply_Click">
+                        <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
+                              VerticalAlignment="Center">
+                            <Path Data="{StaticResource ApplyIcon}"
+                                  Width="{StaticResource ThemeSize-Double}"
+                                  Height="{StaticResource ThemeSize-Double}"
+                                  Margin="0 0 6 0 " />
+                            <TextBlock Grid.Column="1" Text="Установить" Classes="ONE-H3-Bold"
+                                       VerticalAlignment="Center" />
+                        </Grid>
+                    </Button>
+                    <Button Content="Отмена" Classes="Secondary Large" Click="CancelButton_Click" />
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

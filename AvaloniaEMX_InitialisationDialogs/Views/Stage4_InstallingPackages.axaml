@@ -1,0 +1,60 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
+             Width="600"
+             MinHeight="100"
+             x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage4_InstallingPackages">
+    <Grid RowDefinitions="Auto,Auto,Auto">
+        <local:StageTitleBar Grid.Row="0"/>
+        <!-- 2. Картинка-Баннер с заголовком и иконкой -->
+        <Border Grid.Row="1" Margin="0 0 0 0 ">
+            <Grid>
+                <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic3-snall.png"
+                       HorizontalAlignment="Stretch"
+                       VerticalAlignment="Center"
+                       Stretch="UniformToFill" />
+                <Grid ColumnDefinitions="Auto,*" 
+                            VerticalAlignment="Center"
+                            Margin="32,0"> <!-- Отступ текста от краев картинки -->
+                    <Grid Width="64" Height="64">
+                        <!-- Фоновая иконка -->
+                        <Svg Path="/Assets/Icon-empty.svg"/>
+
+                        <!-- Контейнер для масштабирования SVG -->
+                        <Viewbox Width="56" Height="56">
+                            <Canvas Width="32" Height="32" 
+                                    Classes="spinner"
+                                    RenderTransformOrigin="50%,50%">
+                                <Canvas.RenderTransform>
+                                    <RotateTransform />
+                                </Canvas.RenderTransform>
+
+                                <!-- Фоновое кольцо (opacity 0.2) -->
+                                <Path Fill="{StaticResource ForegroundColor}" Opacity="0.2"
+                                      Data="M16 25.3334C21.1547 25.3334 25.3333 21.1547 25.3333 16.0001C25.3333 10.8454 21.1547 6.66675 16 6.66675C10.8453 6.66675 6.66667 10.8454 6.66667 16.0001C6.66667 21.1547 10.8453 25.3334 16 25.3334ZM16 29.3334C23.3637 29.3334 29.3333 23.3638 29.3333 16.0001C29.3333 8.63628 23.3637 2.66675 16 2.66675C8.6362 2.66675 2.66667 8.63628 2.66667 16.0001C2.66667 23.3638 8.6362 29.3334 16 29.3334Z" />
+            
+                                <!-- Основные сегменты (белые) -->
+                                <Path Fill="{StaticResource ForegroundColor}" 
+                                      Data="M16 29.3333C23.3637 29.3333 29.3333 23.3637 29.3333 16H25.3333C25.3333 21.1547 21.1547 25.3333 16 25.3333V29.3333Z" />
+                                <Path Fill="{StaticResource ForegroundColor}" 
+                                      Data="M2.66667 16.0001C2.66667 8.63628 8.6362 2.66675 16 2.66675V6.66675C10.8453 6.66675 6.66667 10.8454 6.66667 16.0001H2.66667Z" />
+                            </Canvas>
+                        </Viewbox>
+                    </Grid>
+                    <TextBlock  Grid.Column="1" Text="Установка MS Visual C++ 2013 Redistributable (x64)..."
+                                Classes="ONE-H3-Bold"
+                                VerticalAlignment="Center"
+                                TextAlignment="Center"
+                                Foreground="{StaticResource ForegroundColor}" />
+                </Grid>
+            </Grid>
+        </Border>
+        <!-- 3. Контент -->
+        
+
+        <!-- 5. Нижние кнопки -->
+
+    </Grid>
+</UserControl>

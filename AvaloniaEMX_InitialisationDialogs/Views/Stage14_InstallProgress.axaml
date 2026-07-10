@@ -1,0 +1,57 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
+             Width="600"
+             MinHeight="400"
+             x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage14_InstallProgress">
+  <Grid RowDefinitions="Auto,Auto,*,Auto">
+     <local:StageTitleBar Grid.Row="0"/>
+    <!-- 1. Banner -->
+    <Border Grid.Row="1" Margin="0 0 0 8">
+      <Grid>
+        <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic3-big.png"
+               HorizontalAlignment="Stretch"
+               VerticalAlignment="Center"
+               Stretch="UniformToFill" />
+        <StackPanel VerticalAlignment="Top"
+                    HorizontalAlignment="Center"
+                    Margin="0,16,0,0">
+          <TextBlock Text="Состояние процесса установки"
+                     MaxWidth="600"
+                     TextWrapping="Wrap"
+                     Classes="ONE-H0-Bold"
+                     TextAlignment="Center"
+                     Foreground="{StaticResource ForegroundColor}" />
+          <Grid Margin="0 6 0 0">
+            <Svg Path="/Assets/Icon4-install.svg" Width="80" Height="80" />
+          </Grid>
+        </StackPanel>
+      </Grid>
+    </Border>
+    <!-- 2. Content -->
+    <Border Grid.Row="2" Margin="{StaticResource ThemePaddingDownAndSides-Medium}">
+      <Grid>
+        <Border Classes="content-background" />
+        <Grid Margin="{StaticResource ThemePadding-Medium}">
+          <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}" VerticalAlignment="Center">
+            <TextBlock Text="Пожалуйста, подождите, пока ПО AxxonNext v.5.5.2.5 установится на Ваш компьютер. Продолжительность установки зависит от операционной системы и аппаратного обеспечения компьютера."
+                       TextWrapping="Wrap"
+                       Classes="ONE-H3-Regular"
+                       Margin="{StaticResource ThemePaddingDown-Regular}" />
+            <TextBlock Text="Состояние:" Classes="ONE-H3-Bold"  Margin="{StaticResource ThemePaddingDown-Half}"/>
+            <ProgressBar x:Name="InstallProgressBar" Minimum="0" Maximum="100" Height="24"
+                         Foreground="{StaticResource PrimaryColor}" />
+          </StackPanel>
+        </Grid>
+      </Grid>
+    </Border>
+    <!-- 3. Buttons -->
+    <Border Grid.Row="3" Margin="{StaticResource ThemePaddingSides-Medium}">
+      <Grid>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+          <Button Content="Отмена" Classes="Secondary Large" Click="CancelButton_Click" />
+        </StackPanel>
+      </Grid>
+    </Border>
+  </Grid>
+</UserControl>
