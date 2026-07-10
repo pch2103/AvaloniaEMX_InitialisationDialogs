@@ -1,10 +1,10 @@
-# AGENTS.md — InstallatorEremexAvalonia
+# AGENTS.md — AvaloniaEMX_InitialisationDialogs
 
 ## Quick start
 
 ```powershell
 dotnet build
-dotnet run --project InstallatorEremexAvalonia
+dotnet run --project AvaloniaEMX_InitialisationDialogs
 ```
 
 No test, lint, or typecheck projects exist. The only verification is building.
@@ -12,25 +12,30 @@ No test, lint, or typecheck projects exist. The only verification is building.
 ## Architecture
 
 - **Single** .NET 8 / Avalonia 11.3.8 desktop app (`WinExe`), with **Eremex commercial controls** (v1.3.x).
-- **Code-behind wizard** — no MVVM, no DI, no navigation service. `MainWindow` holds a named `ContentControl` (`MainContentControl`). Each Stage `UserControl` references `VisualRoot` to call `ShowStageN()` methods directly on `MainWindow`.
+- **Code-behind wizard** — no MVVM, no DI, no navigation service. `MainWindow` (extends Eremex `MxWindow`) holds a named `ContentControl` (`MainContentControl`). Each Stage `UserControl` references `VisualRoot` to call `ShowStageN()` methods directly on `MainWindow`.
 - **No `ViewModels/`, `Models/`, or `Services/`** directories. All logic is in `Views/*.axaml.cs`.
 - No MVVM. `Stage3_Components` uses self-DataContext (`this.DataContext = this`), not a separate ViewModel.
+- **Reusable controls** exist in `Views/`: `InfoBlockView` and `ErrorBlockView` — `UserControl` subclasses with `StyledProperty<string>` for `HeaderText`/`BodyText`.
 - Entrypoint: `Program.cs` → `App.axaml.cs` → `MainWindow`.
 
 ## Stage flow
 
 `MainWindow` creates each stage in code-behind and injects data via constructor args.
 
-| Stage | File | Purpose |
-|-------|------|---------|
-| 1 | `Stage1-LanguageSelect` | Language picker |
-| 2 | `Stage2-InstallationType` | Install type selection |
-| 3 | `Stage3-Components` | Component tree (Eremex TreeList) |
-| 4 | `Stage4_InstallingPackages` | Progress/splash with 4s delay |
-| 5 | `Stage5-Splash1` | Splash screen |
-| 6 | `Stage6-License` | License agreement |
-| 7 | `Stage7_ConsentMetadata` | Consent form |
-| 8 | `Stage8_СalculationMetadata` | Calculation tool |
+| Stage | File | Purpose | Next → | ← Prev |
+|-------|------|---------|--------|--------|
+| 1 | `Stage1_LanguageSelect` | Language picker | Stage2 | — |
+| 2 | `Stage2_InstallationType` | Install type selection | Stage3 | Stage1 |
+| 3 | `Stage3_Components` | Component tree (Eremex TreeList) | Stage4 | Stage2 |
+| 4 | `Stage4_InstallingPackages` | Progress/splash with 4s delay | Stage5 (auto) | — |
+| 5 | `Stage5_Splash1` | Splash screen | Stage6 | Stage3 |
+| 6 | `Stage6_License` | License agreement | Stage7 | Stage5 |
+| 7 | `Stage7_ConsentMetadata` | Consent form | Stage8 | Stage6 |
+| 8 | `Stage8_СalculationMetadata` | Calculation tool | Stage9 | Stage7 |
+| 9 | `Stage9_DiskSelection` | Disk selection (DriveInfo) | Stage10 | Stage8 |
+| 10 | `Stage10_ComponentsSelection` | Component selection (Eremex CheckEditor) | Stage11 | Stage9 |
+| 11 | `Stage11_SetupType` | Setup type (Radio + InfoBlockView) | Stage12 | Stage10 |
+| 12 | `Stage12_DomainJoin` | Domain join options | — (self-loop bug) | Stage11 |
 
 ## Styling
 
@@ -43,7 +48,8 @@ No test, lint, or typecheck projects exist. The only verification is building.
 
 - **Compiled bindings enabled** (`AvaloniaUseCompiledBindingsByDefault=true`) — use `x:DataType` and avoid reflection-based binding.
 - **Cyrillic comments and class names** — some stage names contain Russian text (e.g. `Stage8_СalculationMetadata` with a Cyrillic "С"). Preserve them as-is.
-- Stage files use a mix of naming styles: `Stage1-LanguageSelect`, `Stage4_InstallingPackages`, `Stage8_СalculationMetadata`. Follow the existing convention per file.
+- **Unified naming convention** — all stage files use underscores: `Stage1_LanguageSelect`, `Stage4_InstallingPackages`, `Stage8_СalculationMetadata`. Class names match filenames (same underscore format).
+- `Stage7_ConsentMetadata` class was fixed from the original `Stage7__ConsentMetadata` (double underscore) — do not reintroduce the double underscore.
 - Navigation is imperative — do not introduce a ViewModel navigation service.
 - `LanguageEnum.cs` uses `[Display]` and `[Image]` attributes for localized strings.
 
@@ -52,6 +58,8 @@ No test, lint, or typecheck projects exist. The only verification is building.
 - Eremex NuGet packages require a commercial license — `dotnet restore` may fail without a configured Eremex NuGet feed or license.
 - Only **Debug** configuration includes `Avalonia.Diagnostics` (see csproj conditional).
 - app.manifest is required on Windows for window transparency — do not remove.
+- `.gitignore` is in the repo root — standard .NET/Avalonia rules (bin/, obj/, .vs/, .idea/, NuGet artifacts). Do not remove or override.
+- `Stage12_DomainJoin` has a self-navigation bug: `Next_Click` calls `mainWindow.ShowStage12()` instead of a next stage. Fix when Stage13 is added or the wizard should complete.
 
 ## AI Behavior Rules (Правила поведения ИИ)
 

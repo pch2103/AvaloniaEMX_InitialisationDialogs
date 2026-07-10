@@ -1,6 +1,6 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InstallatorEremexAvalonia", "InstallatorEremexAvalonia\InstallatorEremexAvalonia.csproj", "{E828EED5-CEE4-47C7-92DF-24888CEE4361}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvaloniaEMX_InitialisationDialogs", "AvaloniaEMX_InitialisationDialogs\AvaloniaEMX_InitialisationDialogs.csproj", "{E828EED5-CEE4-47C7-92DF-24888CEE4361}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
