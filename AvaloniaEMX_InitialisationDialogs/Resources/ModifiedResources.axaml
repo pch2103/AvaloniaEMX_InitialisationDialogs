@@ -56,7 +56,7 @@
             <SolidColorBrush x:Key="Fill/Neutral/Primary/Pressed" Color="{StaticResource ThemePrimaryColorShade20}" />
             <SolidColorBrush x:Key="Fill/Neutral/Primary/Disabled" Color="{StaticResource ThemeBackgroundColor-900}" />
             <SolidColorBrush x:Key="Text/Accent/Error" Color="{StaticResource ThemeRed}" />
-            <SolidColorBrush x:Key=" Outline/Accent/Error" Color="{StaticResource ThemeRed}" />
+            <SolidColorBrush x:Key="Outline/Accent/Error" Color="{StaticResource ThemeRed}" />
 
 
         </ResourceDictionary>
@@ -573,5 +573,5 @@
             </Style>
         </Style>
     </ControlTheme>
-    
+
 </ResourceDictionary>

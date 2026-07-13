@@ -330,7 +330,7 @@
     </Style>
 
     <Style Selector="Button.Empty:pointerover /template/ Border#PART_BackgroundBorder">
-        <Setter Property="Background" Value="{StaticResource TransparentColor}" />
+        <Setter Property="Background" Value="{StaticResource TransparentBrush}" />
     </Style>
 
     <!-- Button -->
@@ -378,15 +378,6 @@
 
     <Style Selector="Button.Primary:pointerover">
         <Setter Property="Background" Value="{StaticResource PrimaryColorTint20}" />
-    </Style>
-
-    <Style Selector="Button.Primary:focus">
-        <Style Selector="^ /template/ Border#PART_BackgroundBorder">
-            <Setter Property="Background" Value="{DynamicResource PrimaryColorTint20}" />
-        </Style>
-        <Style Selector="^ /template/ ContentPresenter#PART_ContentPresenter">
-            <Setter Property="Foreground" Value="{DynamicResource ForegroundColor}" />
-        </Style>
     </Style>
 
     <Style Selector="Button.Primary:pointerover /template/ Border#PART_BackgroundBorder">
