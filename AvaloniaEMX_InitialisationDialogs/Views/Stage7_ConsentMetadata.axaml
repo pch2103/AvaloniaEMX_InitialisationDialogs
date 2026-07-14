@@ -2,8 +2,8 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mxe="https://schemas.eremexcontrols.net/avalonia/editors"
              xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
-             Width="600"
-             MinHeight="400"
+Width="600"
+              Height="480"
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage7_ConsentMetadata">
    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
         <local:StageTitleBar Grid.Row="0"/>
@@ -19,28 +19,19 @@
                 <Border Classes="content-background" />
                 <!-- Функционал -->
                 <Grid Margin="{StaticResource ThemePadding-Medium}">
-                    <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
-
-                        <StackPanel Spacing="{StaticResource ThemeSize-Min}">
-                            <!-- Блок с лицензионным соглашением -->
-                            <ScrollViewer MaxHeight="140">
-                                <StackPanel Spacing="{StaticResource ThemeSize-Min}" Margin="0 0 24 0">
-                                    <TextBlock
-                                        Text=""
-                                        TextWrapping="Wrap"
-                                        Classes="ONE-H3-Regular" >
-                                        <Span>Если вы планируете использовать инструменты видеоаналитики, также известные как детекторы AxxonNext v.5.5.2.5, вам нужно будет хранить данные видеоаналитики, чтобы далее использовать их, к примеру, для поиска. Это называется метаданными.</Span>
-                                        <LineBreak /><LineBreak />
-                                        <Span>Рекомендуем хранить метаданные на отдельном диске. Это не должен быть диск, где хранятся записи с камер либо установлена операционная система.</Span>
-                                        <LineBreak /><LineBreak />
-                                        <Span>Использование для хранения метаданных диска с видеозаписями либо с операционной системой может помешать работе какой-либо из этих трех систем, вплоть до сбоев из-за недостаточной скорости записи или считывания.</Span>
-                                        <LineBreak /><LineBreak />
-                                        <Span>Поставьте метку ниже, подтверждая, что вы понимаете важность правильного расположения хранилища метаданных, и продолжите установку.</Span>
-                                    </TextBlock>
-                                </StackPanel>
-                            </ScrollViewer>
+                    <ScrollViewer VerticalAlignment="Center">
+                        <StackPanel Spacing="{StaticResource ThemeSize-Min}" Margin="0 0 24 0">
+                            <TextBlock TextWrapping="Wrap" Classes="ONE-H3-Regular" >
+                                <Span>Если вы планируете использовать инструменты видеоаналитики, также известные как детекторы AxxonNext v.5.5.2.5, вам нужно будет хранить данные видеоаналитики, чтобы далее использовать их, к примеру, для поиска. Это называется метаданными.</Span>
+                                <LineBreak /><LineBreak />
+                                <Span>Рекомендуем хранить метаданные на отдельном диске. Это не должен быть диск, где хранятся записи с камер либо установлена операционная система.</Span>
+                                <LineBreak /><LineBreak />
+                                <Span>Использование для хранения метаданных диска с видеозаписями либо с операционной системой может помешать работе какой-либо из этих трех систем, вплоть до сбоев из-за недостаточной скорости записи или считывания.</Span>
+                                <LineBreak /><LineBreak />
+                                <Span>Поставьте метку ниже, подтверждая, что вы понимаете важность правильного расположения хранилища метаданных, и продолжите установку.</Span>
+                            </TextBlock>
                         </StackPanel>
-                    </StackPanel>
+                    </ScrollViewer>
                 </Grid>
             </Grid>
         </Border>

@@ -2,8 +2,8 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mxe="https://schemas.eremexcontrols.net/avalonia/editors"
              xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
-             Width="600"
-             MinHeight="400"
+Width="600"
+              Height="480"
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage13_ParametersCheck">
     <Grid RowDefinitions="Auto,Auto,*,Auto,Auto">
         <local:StageTitleBar Grid.Row="0"/>
@@ -16,8 +16,9 @@
             <Grid>
                 <Border Classes="content-background" />
                 <Grid Margin="{StaticResource ThemePadding-Medium}">
-                    <Grid RowDefinitions="*,Auto">
+                    <Grid RowDefinitions="*,Auto" VerticalAlignment="Center">
                         <!-- Parameter list -->
+                        <ScrollViewer>
                         <StackPanel Grid.Row="0" Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
                             <TextBlock
                                 Text="С помощью программы установки Вы произвели выбор следующих компонентов, которые будут установлены на Ваш компьютер:"
@@ -37,6 +38,7 @@
                                 <TextBlock Grid.Column="1" Text="Сервер и Клиент" Classes="ONE-H2-Medium" VerticalAlignment="Center" />
                             </Grid>
                         </StackPanel>
+                    </ScrollViewer>
                     </Grid>
                 </Grid>
             </Grid>

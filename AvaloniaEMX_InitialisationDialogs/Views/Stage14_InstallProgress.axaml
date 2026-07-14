@@ -1,8 +1,8 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
-             Width="600"
-             MinHeight="400"
+Width="600"
+              Height="480"
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage14_InstallProgress">
   <Grid RowDefinitions="Auto,Auto,*,Auto">
      <local:StageTitleBar Grid.Row="0"/>

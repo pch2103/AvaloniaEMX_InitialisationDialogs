@@ -2,8 +2,8 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mxe="https://schemas.eremexcontrols.net/avalonia/editors"
              xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
-             Width="600"
-             MinHeight="400"
+Width="600"
+              Height="480"
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage6_License">
     <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
         <local:StageTitleBar Grid.Row="0"/>
@@ -19,28 +19,28 @@
                 <Border Classes="content-background" />
                 <!-- Функционал -->
                 <Grid Margin="{StaticResource ThemePadding-Medium}">
-                    <StackPanel Orientation="Vertical" Spacing="{StaticResource ThemeSize-Min}">
+                    <ScrollViewer VerticalAlignment="Center">
+                        <StackPanel Spacing="{StaticResource ThemeSize-Min}" Margin="0 0 24 0">
+                            <TextBlock Text="ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ ПОЛЬЗОВАТЕЛЕМ"
+                                       Classes="ONE-H2-Medium"
+                                       TextAlignment="Center"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap" />
 
-                        <StackPanel Spacing="{StaticResource ThemeSize-Min}">
-                            <!-- Блок с лицензионным соглашением -->
-                            <ScrollViewer MaxHeight="140">
-                                <StackPanel Spacing="{StaticResource ThemeSize-Min}" Margin="0 0 24 0">
-                                    <!-- Заголовок внутри текста -->
-                                    <TextBlock Text="ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ ПОЛЬЗОВАТЕЛЕМ"
-                                               Classes="ONE-H2-Medium"
-                                               TextAlignment="Center"
-                                               FontWeight="Bold"
-                                               TextWrapping="Wrap" />
+                            <TextBlock Text="ВАЖНО! С условиями данного лицензионного соглашения необходимо внимательно ознакомиться перед установкой, копированием и/или использованием данного программного обеспечения (программы для ЭВМ). Установка, копирование или использование данного программного обеспечения означает Ваше полное и безоговорочное согласие со всеми условиями настоящего лицензионного соглашения. Если Вы не согласны с какими-либо пунктами, Вы обязаны незамедлительно прекратить установку и удалить все копии программы."
+                                       TextWrapping="Wrap"
+                                       Classes="ONE-H3-Regular" />
 
-                                    <!-- Основной текст -->
-                                    <TextBlock
-                                        Text="ВАЖНО! С условиями данного лицензионного соглашения необходимо внимательно ознакомиться перед установкой, копированием и/или использованием данного программного обеспечения (программы для ЭВМ). Установка, копирование или использование данного программного обеспечения означает Ваше полное и безоговорочное согласие со всеми условиями настоящего лицензионного соглашения. Если Вы не согласны с какими-либо пунктами, Вы обязаны незамедлительно прекратить установку и удалить все копии программы."
-                                        TextWrapping="Wrap"
-                                        Classes="ONE-H3-Regular" />
-                                </StackPanel>
-                            </ScrollViewer>
+                            <TextBlock Text="1. ПРЕДМЕТ СОГЛАШЕНИЯ" Classes="ONE-H3-Bold" TextWrapping="Wrap" Margin="0 8 0 0" />
+                            <TextBlock Text="1.1. Настоящее Лицензионное соглашение (далее — Соглашение) заключается между компанией-правообладателем и лицом, устанавливающим и/или использующим Программное обеспечение AxxonNext (далее — ПО). Использование ПО регулируется законодательством Российской Федерации об охране результатов интеллектуальной деятельности." TextWrapping="Wrap" Classes="ONE-H3-Regular" />
+
+                            <TextBlock Text="2. ПРАВА И ОГРАНИЧЕНИЯ" Classes="ONE-H3-Bold" TextWrapping="Wrap" Margin="0 8 0 0" />
+                            <TextBlock Text="2.1. Правообладатель предоставляет Пользователю неисключительное право использования ПО на условиях простой (неисключительной) лицензии. 2.2. Пользователь имеет право установить ПО на один компьютер, если иное не предусмотрено условиями приобретения лицензии. 2.3. Запрещается декомпиляция, дизассемблирование, модификация или создание производных продуктов на основе ПО без письменного согласия правообладателя." TextWrapping="Wrap" Classes="ONE-H3-Regular" />
+
+                            <TextBlock Text="3. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ" Classes="ONE-H3-Bold" TextWrapping="Wrap" Margin="0 8 0 0" />
+                            <TextBlock Text="3.1. Программное обеспечение предоставляется «как есть» (as is). Правообладатель не несёт ответственности за прямой или косвенный ущерб, возникший в результате использования или невозможности использования ПО, включая потерю данных, упущенную выгоду или простои в работе систем." TextWrapping="Wrap" Classes="ONE-H3-Regular" />
                         </StackPanel>
-                    </StackPanel>
+                    </ScrollViewer>
                 </Grid>
             </Grid>
         </Border>

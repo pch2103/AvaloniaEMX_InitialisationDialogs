@@ -4,20 +4,32 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
              Width="600"
-             MinHeight="100"
+             Height="480"
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage5_Splash1">
 
-        <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
         <local:StageTitleBar Grid.Row="0"/>
-        <!-- 2. Картинка-Баннер с заголовком и иконкой -->
+        <!-- 2. Баннер с заголовком, описанием и логотипом -->
         <local:BannerView Grid.Row="1"
                           HeaderText="Подготовка к установке AxxonNext v.5.5.2.5"
                           BodyText="Пожалуйста, подождите пока программа установки подготовится к выполнению установки AxxonNext v.5.5.2.5"
                           ShowLogo="True" />
         <!-- 3. Контент -->
-
+        <Border Grid.Row="2" Margin="{StaticResource ThemePaddingDownAndSides-Medium}">
+            <Grid>
+                <Border Classes="content-background" />
+                <Grid Margin="{StaticResource ThemePadding-Medium}">
+                    <StackPanel Orientation="Vertical" Spacing="8"
+                                VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock x:Name="StatusText" Text="Подготовка к установке..."
+                                   Classes="ONE-H2-Medium"
+                                   HorizontalAlignment="Center" />
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Border>
         <!-- 5. Нижние кнопки -->
-        <Border Grid.Row="2" Margin="{StaticResource ThemePaddingSides-Medium}">
+        <Border Grid.Row="4" Margin="{StaticResource ThemePaddingSides-Medium}">
             <Grid>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
                     <Button Classes="Primary Large" Click="Prev_Click">
@@ -31,7 +43,7 @@
                                        VerticalAlignment="Center" />
                         </Grid>
                     </Button>
-                    <Button Classes="Primary Large" Click="Next_Click">
+                    <Button x:Name="NextButton" Classes="Primary Large" Click="Next_Click" IsEnabled="False">
                         <Grid ColumnDefinitions="Auto,*" Height="{StaticResource ThemeSize-Large}"
                               VerticalAlignment="Center">
                             <Path Data="{StaticResource ArrowRight}"

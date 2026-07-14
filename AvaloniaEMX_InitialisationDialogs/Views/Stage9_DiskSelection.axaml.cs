@@ -49,7 +49,27 @@ public partial class Stage9_DiskSelection : UserControl
                 GroupName = "DrivesDisk"
             };
 
-            radio.IsCheckedChanged += (s, e) => NextButton.IsEnabled = true;
+            radio.IsCheckedChanged += (s, e) =>
+            {
+                if (s is RadioButton rb && rb.IsChecked != true) return;
+                NextButton.IsEnabled = true;
+                if (isSystemDrive)
+                {
+                    UserContentControl.Content = new WarningBlockView
+                    {
+                        HeaderText = "Внимание!",
+                        BodyText = "Из-за большого объёма данных крайне не рекомендуется использовать системный диск для хранения данных"
+                    };
+                }
+                else
+                {
+                    UserContentControl.Content = new InfoBlockView
+                    {
+                        HeaderText = "Диск выбран",
+                        BodyText = "Выбранный диск подходит для хранения метаданных. Убедитесь, что на нём достаточно свободного места."
+                    };
+                }
+            };
 
             var freeSpaceText = new TextBlock
             {
@@ -63,6 +83,12 @@ public partial class Stage9_DiskSelection : UserControl
             drivePanel.Children.Add(freeSpaceText);
             DrivesPanel.Children.Add(drivePanel);
         }
+
+        UserContentControl.Content = new WarningBlockView
+        {
+            HeaderText = "Выберите диск",
+            BodyText = "Не рекомендуется использовать системный диск для хранения метаданных. Выберите диск с достаточным объёмом свободного пространства."
+        };
     }
 
     private void Next_Click(object? sender, RoutedEventArgs e)

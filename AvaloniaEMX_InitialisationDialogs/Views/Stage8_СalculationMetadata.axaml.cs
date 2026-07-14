@@ -28,15 +28,27 @@ public partial class Stage8_СalculationMetadata : UserControl
     private void TryAutoCalculate()
     {
         if (DetectorsCount.EditorValue != null && long.TryParse(DetectorsCount.EditorValue.ToString(), out long detectors) &&
-            DaysCount.EditorValue != null && long.TryParse(DaysCount.EditorValue.ToString(), out long days))
+            DaysCount.EditorValue != null && long.TryParse(DaysCount.EditorValue.ToString(), out long days) &&
+            detectors > 0 && days > 0)
         {
             long result = detectors * days;
             RequiredSpaceResult.EditorValue = $"{result} Гб";
             NextButton.IsEnabled = true;
+            UserContentControl.Content = new InfoBlockView
+            {
+                HeaderText = "Расчёт выполнен",
+                BodyText = "Необходимое место рассчитано. Вы можете продолжить."
+            };
         }
         else
         {
+            RequiredSpaceResult.EditorValue = string.Empty;
             NextButton.IsEnabled = false;
+            UserContentControl.Content = new ErrorBlockView
+            {
+                HeaderText = "Ошибка ввода",
+                BodyText = "Проверьте правильность введённых значений. Количество детекторов и дней должно быть положительным числом."
+            };
         }
     }
     private void Next_Click(object? sender, RoutedEventArgs e)
@@ -66,22 +78,27 @@ public partial class Stage8_СalculationMetadata : UserControl
 
     private void Calc_Click(object sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
-        // Безопасно пытаемся распарсить текст из полей, используя EditorValue
         if (DetectorsCount.EditorValue != null && long.TryParse(DetectorsCount.EditorValue.ToString(), out long detectors) &&
-            DaysCount.EditorValue != null && long.TryParse(DaysCount.EditorValue.ToString(), out long days))
+            DaysCount.EditorValue != null && long.TryParse(DaysCount.EditorValue.ToString(), out long days) &&
+            detectors > 0 && days > 0)
         {
-            // Выполняем умножение
             long result = detectors * days;
-
-            // Записываем результат обратно через EditorValue
             RequiredSpaceResult.EditorValue = $"{result} Гб";
-
             NextButton.IsEnabled = true;
+            UserContentControl.Content = new InfoBlockView
+            {
+                HeaderText = "Расчёт выполнен",
+                BodyText = "Необходимое место рассчитано. Вы можете продолжить."
+            };
         }
         else
         {
-            // Если данные не введены или некорректны
             RequiredSpaceResult.EditorValue = "Ошибка ввода";
+            UserContentControl.Content = new ErrorBlockView
+            {
+                HeaderText = "Ошибка ввода",
+                BodyText = "Проверьте правильность введённых значений. Количество детекторов и дней должно быть положительным числом."
+            };
         }
     }
 }
