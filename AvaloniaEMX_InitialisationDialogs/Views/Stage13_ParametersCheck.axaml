@@ -7,28 +7,10 @@
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.Stage13_ParametersCheck">
     <Grid RowDefinitions="Auto,Auto,*,Auto,Auto">
         <local:StageTitleBar Grid.Row="0"/>
-        <!-- 1. Banner -->
-        <Border Grid.Row="1" Margin="0 0 0 8">
-            <Grid>
-                <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic2-big.png"
-                       HorizontalAlignment="Stretch"
-                       VerticalAlignment="Center"
-                       Stretch="UniformToFill" />
-                <StackPanel VerticalAlignment="Top"
-                            HorizontalAlignment="Center"
-                            Margin="0,16,0,0">
-                    <TextBlock Text="Проверка выбранных параметров установки"
-                               MaxWidth="600"
-                               TextWrapping="Wrap"
-                               Classes="ONE-H0-Bold"
-                               TextAlignment="Center"
-                               Foreground="{StaticResource ForegroundColor}" />
-                    <Grid Margin="0 6 0 0">
-                        <Svg Path="/Assets/Icon3-component.svg" Width="80" Height="80" />
-                    </Grid>
-                </StackPanel>
-            </Grid>
-        </Border>
+        <!-- 2. Картинка-Баннер с заголовком и иконкой -->
+        <local:BannerView Grid.Row="1"
+                          HeaderText="Проверка выбранных параметров установки"
+                          ShowLogo="True" />
         <!-- 2. Content -->
         <Border Grid.Row="2" Margin="{StaticResource ThemePaddingDownAndSides-Medium}">
             <Grid>

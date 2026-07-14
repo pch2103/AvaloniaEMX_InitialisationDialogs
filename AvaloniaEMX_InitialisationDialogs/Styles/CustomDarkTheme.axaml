@@ -85,7 +85,7 @@
         <FontFamily x:Key="DefaultFont">Segoe UI, Roboto, San Francisco, sans-serif</FontFamily>
 
         <!-- Кисти на основе цветов Background и Foreground-->
-        <SolidColorBrush x:Key="BackgroundColor" Color="{StaticResource TransparentBrush}" />
+        <SolidColorBrush x:Key="BackgroundColor" Color="Transparent" />
         <SolidColorBrush x:Key="BackgroundColor-900" Color="{DynamicResource ThemeBackgroundColor-900}" />
         <SolidColorBrush x:Key="BackgroundColor-800" Color="{DynamicResource ThemeBackgroundColor-800}" />
         <SolidColorBrush x:Key="BackgroundColor-700" Color="{DynamicResource ThemeBackgroundColor-700}" />
@@ -119,7 +119,7 @@
         <SolidColorBrush x:Key="OrangeColor" Color="{DynamicResource ThemeOrange}"/>
         <SolidColorBrush x:Key="OrangeColor-40" Color="{DynamicResource ThemeOrange}"   Opacity="0.4"/>
 
-        <SolidColorBrush x:Key="TransparentColor" Color="{StaticResource TransparentBrush}" />
+        <SolidColorBrush x:Key="TransparentColor" Color="Transparent" />
     </Styles.Resources>
 
 
@@ -160,7 +160,7 @@
     </Style>
 
     <Style Selector="TextBlock.ONE-H0-Bold">
-        <Setter Property="FontSize" Value="28" />
+        <Setter Property="FontSize" Value="22" />
         <Setter Property="FontWeight" Value="Bold" />
         <Setter Property="Foreground" Value="{DynamicResource ForegroundColor}" />
     </Style>

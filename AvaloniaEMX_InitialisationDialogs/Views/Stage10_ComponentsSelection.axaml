@@ -8,34 +8,10 @@
   <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
      <local:StageTitleBar Grid.Row="0"/>
     <!-- 2. Картинка-Баннер с заголовком и иконкой -->
-    <Border Grid.Row="1" Margin="0 0 0 8 ">
-      <Grid>
-        <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic3-big.png"
-               HorizontalAlignment="Stretch"
-               VerticalAlignment="Center"
-               Stretch="UniformToFill" />
-        <StackPanel VerticalAlignment="Top"
-                    HorizontalAlignment="Center"
-                    Margin="0,16,0,0">
-          <TextBlock Text="Выбор компонентов"
-                     MaxWidth="600"
-                     TextWrapping="Wrap"
-                     Classes="ONE-H0-Bold"
-                     TextAlignment="Center"
-                     Foreground="{StaticResource ForegroundColor}" />
-          <TextBlock Text="Выберите компоненты AxxonNext v.5.5.2.5, которые Вы хотите установить"
-                     MaxWidth="500"
-                     TextWrapping="Wrap"
-                     Classes="ONE-Pararaph-Bold"
-                     TextAlignment="Center"
-                     Foreground="{StaticResource ForegroundColor}"
-                     Opacity="0.8" />
-          <Grid Grid.Row="1" Margin="0 6 0 0 ">
-            <Svg Path="/Assets/Icon2-installationType.svg" Width="80" Height="80" />
-          </Grid>
-        </StackPanel>
-      </Grid>
-    </Border>
+        <local:BannerView Grid.Row="1"
+                          HeaderText="Выбор компонентов"
+                          BodyText="Выберите компоненты AxxonNext v.5.5.2.5, которые Вы хотите установить"
+                          ShowLogo="True" />
     <!-- 3. Контент -->
     <Border Grid.Row="2" Margin="{StaticResource ThemePaddingDownAndSides-Medium}">
       <Grid>

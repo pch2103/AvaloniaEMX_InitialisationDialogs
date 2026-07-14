@@ -1,7 +1,7 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="AvaloniaEMX_InitialisationDialogs.Views.StageTitleBar">
-  <Border Margin="{StaticResource ThemePaddingDownAndSides-Medium}"
+  <Border Margin="16,0,16,8"
           Height="{StaticResource ThemeSize-Large}">
     <Grid ColumnDefinitions="Auto, *, Auto">
       <Border Grid.Column="0" Background="Transparent" Margin="0 0 6 0"

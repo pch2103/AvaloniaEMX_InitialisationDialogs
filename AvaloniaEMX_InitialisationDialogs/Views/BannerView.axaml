@@ -1,0 +1,41 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:AvaloniaEMX_InitialisationDialogs.Views"
+             x:Class="AvaloniaEMX_InitialisationDialogs.Views.BannerView">
+    <UserControl.Resources>
+        <local:StringNotEmptyConverter x:Key="StringNotEmptyConverter" />
+    </UserControl.Resources>
+
+    <Border MinHeight="80" Margin="0 0 0 8">
+        <Grid>
+            <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/blue_heaser_back.png"
+                   HorizontalAlignment="Stretch"
+                   VerticalAlignment="Stretch"
+                   Stretch="UniformToFill" />
+            <Grid ColumnDefinitions="*, Auto" Margin="32 8">
+                <StackPanel Grid.Column="0" VerticalAlignment="Center"
+                            HorizontalAlignment="Left">
+                    <TextBlock Text="{Binding HeaderText, RelativeSource={RelativeSource AncestorType=local:BannerView}}"
+                               Classes="ONE-H0-Bold"
+                               TextAlignment="Left"
+                               TextWrapping="Wrap"
+                               Foreground="{StaticResource ForegroundColor}"
+                               IsVisible="{Binding HeaderText, RelativeSource={RelativeSource AncestorType=local:BannerView}, Converter={StaticResource StringNotEmptyConverter}}" />
+                    <TextBlock Text="{Binding BodyText, RelativeSource={RelativeSource AncestorType=local:BannerView}}"
+                               Classes="ONE-Pararaph-Bold"
+                               TextAlignment="Left"
+                               TextWrapping="Wrap"
+                               Foreground="{StaticResource ForegroundColor}"
+                               Opacity="0.8"
+                               IsVisible="{Binding BodyText, RelativeSource={RelativeSource AncestorType=local:BannerView}, Converter={StaticResource StringNotEmptyConverter}}" />
+                </StackPanel>
+                <Viewbox Grid.Column="1" Stretch="Uniform" Height="60"
+                         HorizontalAlignment="Right"
+                         VerticalAlignment="Center"
+                         IsVisible="{Binding ShowLogo, RelativeSource={RelativeSource AncestorType=local:BannerView}}">
+                    <Svg Path="/Assets/one-logo.svg" />
+                </Viewbox>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

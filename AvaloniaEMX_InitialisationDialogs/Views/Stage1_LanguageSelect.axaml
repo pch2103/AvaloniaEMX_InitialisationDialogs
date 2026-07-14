@@ -10,20 +10,18 @@
     <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto">
         <local:StageTitleBar Grid.Row="0"/>
         <!-- 2. Картинка-Баннер с заголовком и иконкой -->
-        <Border Grid.Row="1" Margin="0 0 0 8 ">
+        <Border Grid.Row="1" Height="80" Margin="0 0 0 8">
             <Grid>
-                <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/HeaderPic2-small.png"
-                       HorizontalAlignment="Stretch"
-                       VerticalAlignment="Center"
-                       Stretch="UniformToFill" />
-                <StackPanel VerticalAlignment="Top"
-                            HorizontalAlignment="Center"
-                            Margin="0,8,0,0"> <!-- Отступ текста от краев картинки -->
-
-                    <Grid Grid.Row="1">
-                        <Svg Path="/Assets/Icon1-language.svg" Width="80" Height="80" />
-                    </Grid>
-                </StackPanel>
+                <Image Source="avares://AvaloniaEMX_InitialisationDialogs/Assets/blue_heaser_back.png"
+                    HorizontalAlignment="Stretch"
+                    VerticalAlignment="Stretch"
+                    Stretch="UniformToFill" />
+                <Viewbox Stretch="Uniform"
+                        Margin="{StaticResource ThemePadding-Half}"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center">
+                    <Svg Path="/Assets/one-logo.svg" />
+                </Viewbox>
             </Grid>
         </Border>
         <!-- 3. Контент -->
